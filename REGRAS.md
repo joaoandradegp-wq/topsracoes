@@ -1,7 +1,7 @@
 # Tops Rações: regras das postagens diárias no Instagram
 
 Conta: @topsracoes.pet. Metricool: marca 9415298, fuso America/Sao_Paulo.
-Horários: **10h** (ração para cães), **12h** (ração para gatos), **18h** (variado: casinha, coleira, mordedor ou Foster).
+Horários: **2 posts por dia, 9h e 15h**. Um é ração para cães ou gatos; o outro alterna entre ração da outra espécie e variado (casinha, coleira, mordedor ou Foster). Em cada 2 dias, mostrar pelo menos um produto de cão e um de gato.
 
 ## Visual
 - Arte 1080x1350 com `modelo/base.py` (veja `modelo/exemplo.py`). Emblema redondo sempre inteiro, em um canto.
@@ -34,7 +34,7 @@ Horários: **10h** (ração para cães), **12h** (ração para gatos), **18h** (
 - Foster UP: cães RP, gatos castrados
 - Casinhas, coleiras e brinquedos de mordida (imagens genéricas, sem marca)
 
-## Datas comemorativas (a arte do dia substitui um dos 3 posts)
+## Datas comemorativas (a arte do dia substitui um dos 2 posts)
 Nacionais: Ano-Novo 1/1, Carnaval 9/2/2027, Dia da Mulher 8/3, Páscoa 28/3/2027, Tiradentes 21/4, Dia do Trabalho 1/5, Dia das Mães (2º domingo de maio), Dia dos Namorados 12/6, festas juninas, Dia dos Pais (2º domingo de agosto), Independência 7/9, Dia das Crianças e N. Sra. Aparecida 12/10, Consciência Negra 20/11, Natal 25/12.
 Belo Horizonte: Corpus Christi 27/5/2027, Assunção de N. Sra. 15/8, aniversário de BH 12/12.
 Pets: Dia Mundial do Gato 17/2, Dia dos Animais 4/10.
