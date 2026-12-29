@@ -42,3 +42,13 @@ Pets: Dia Mundial do Gato 17/2, Dia dos Animais 4/10.
 
 ## Histórico
 Registrar cada post em `historico.csv`. Não repetir produto usado nos últimos 10 posts.
+
+## Posts extras das 15h (extras.csv)
+- O dono programa essas artes à mão no app do Instagram. NÃO agendar no Metricool e NÃO copiar para historico.csv (que conta o limite de 20/mês).
+- Antes de criar o post das 9h, leia extras.csv: não repita produto, foto de animal nem frase que apareça ali até 7 dias antes ou depois.
+
+## Fotos em alta resolução (melhor jeito)
+- Pacote: na página da Petlove, ache o endereço da imagem (`/images/products/ID/product/...`) e troque `/product/` por `/hd_no_extent/`. Abra no navegador, capture e recorte.
+- Animal: abra `https://images.unsplash.com/photo-ID?w=1080&h=1350&fit=crop&q=90` (só fotos grátis) em janela 1400x992 e capture duas metades, [303,0,1097,496] e [303,496,1097,992], com scale 2. Junte as duas.
+- Pacote claro (creme/cinza) some no recortar.py: use contorno manual com grabCut. Os pacotes já prontos estão em modelo/pacotes.
+- base.py tem `foto`, `veu` e `titulo` para arte com foto cheia; veja modelo/extras_2027_01.py.

@@ -12,6 +12,11 @@ def logo(x, y, w=215): return f'<img class=a src="{u("logo.png")}" style="left:{
 def pata(x, y, w, giro, cor): return f'<svg class=a viewBox="0 0 100 100" style="left:{x}px;top:{y}px;width:{w}px;transform:rotate({giro}deg)"><g fill="{cor}">{_P}</g></svg>'
 def pacote(arq, estilo): return f'<img class=a src="{u("pacotes/"+arq)}" style="filter:drop-shadow(0 22px 18px #0006);{estilo}">'
 def foto_fundo_branco(arq, estilo): return f'<img class=a src="{u("fotos/"+arq)}" style="mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(#0000 0,#000 13%,#000 87%,#0000),linear-gradient(90deg,#0000,#000 10%,#000 80%,#0000);-webkit-mask-composite:source-in;{estilo}">'
+def foto(arq, estilo='left:0;top:0;width:1080px'):
+    """Foto cheia, sem multiply (fundos escuros ou coloridos). Aceita mask no estilo para sumir na cor do fundo."""
+    return f'<img class=a src="{u("fotos/"+arq)}" style="{estilo}">'
+def veu(css): return f'<div class=a style="inset:0;background:{css}"></div>'
+def titulo(x, y, cor, l1, l2, cor2, t1=84, t2=112, extra=''): return f'<div class=a style="left:{x}px;top:{y}px;color:{cor};{extra}"><div class=b style="font-size:{t1}px">{l1}</div><div class=k style="font-size:{t2}px;color:{cor2}">{l2}</div></div>'
 def sombra(x, y, w): return f'<div class=a style="left:{x}px;top:{y}px;width:{w}px;height:46px;background:radial-gradient(#0007,#0000 68%)"></div>'
 def item(cor, txt): return f'<div class=m style="display:flex;align-items:center;gap:18px;margin-bottom:14px;font-size:41px"><svg viewBox="0 0 100 100" width=58 height=58 style="flex:none"><circle cx=50 cy=50 r=50 fill="{cor}"/><g fill="#fff" transform="translate(21 18) scale(.58)">{_P}</g></svg>{txt}</div>'
 def selo(estilo, fundo, cor, linha, sabor): return f'<div class="a m" style="{estilo};background:{fundo};color:{cor};border-radius:20px;padding:12px 28px 14px;font-size:32px;box-shadow:0 8px 16px #0004;transform:rotate(-2deg)">{linha}<div class=b style="font-size:46px">{sabor}</div></div>'
