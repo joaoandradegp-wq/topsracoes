@@ -17,6 +17,9 @@ def foto(arq, estilo='left:0;top:0;width:1080px'):
     return f'<img class=a src="{u("fotos/"+arq)}" style="{estilo}">'
 def veu(css): return f'<div class=a style="inset:0;background:{css}"></div>'
 def titulo(x, y, cor, l1, l2, cor2, t1=84, t2=112, extra=''): return f'<div class=a style="left:{x}px;top:{y}px;color:{cor};{extra}"><div class=b style="font-size:{t1}px">{l1}</div><div class=k style="font-size:{t2}px;color:{cor2}">{l2}</div></div>'
+def marca_dagua(cor, pos, op=.5):
+    """Patinhas de marca d'água para espaços vazios. pos = [(x, y, largura, giro), ...]. Coloque ANTES das fotos/pacotes ou só em área vazia."""
+    return f'<div class=a style="inset:0;opacity:{op}">' + ''.join(pata(x, y, w, g, cor) for x, y, w, g in pos) + '</div>'
 def sombra(x, y, w): return f'<div class=a style="left:{x}px;top:{y}px;width:{w}px;height:46px;background:radial-gradient(#0007,#0000 68%)"></div>'
 def item(cor, txt): return f'<div class=m style="display:flex;align-items:center;gap:18px;margin-bottom:14px;font-size:41px"><svg viewBox="0 0 100 100" width=58 height=58 style="flex:none"><circle cx=50 cy=50 r=50 fill="{cor}"/><g fill="#fff" transform="translate(21 18) scale(.58)">{_P}</g></svg>{txt}</div>'
 def selo(estilo, fundo, cor, linha, sabor): return f'<div class="a m" style="{estilo};background:{fundo};color:{cor};border-radius:20px;padding:12px 28px 14px;font-size:32px;box-shadow:0 8px 16px #0004;transform:rotate(-2deg)">{linha}<div class=b style="font-size:46px">{sabor}</div></div>'

@@ -6,16 +6,21 @@ O tipo segue o ciclo cão, gato, cão, gato, variado (casinha, coleira, mordedor
 
 ## Visual
 - Arte 1080x1350 com `modelo/base.py` (veja `modelo/exemplo.py`). Emblema redondo sempre inteiro, em um canto.
-- Fundo claro ou foto/cenário real. O amarelo é só detalhe; as cores principais vêm da embalagem do produto.
+- **Fundo sempre claro. Nunca fundo preto ou escuro**, nem foto de ambiente escuro, nem faixa escura atrás do texto.
+- Se sobrar espaço vazio, use patinhas de marca d'água (`marca_dagua` no base.py), sem cobrir animal, pessoa, pacote ou texto.
+- A foto pode ser só do animal ou de pessoas adultas interagindo com cães e gatos (abraço, carinho, casa clara). Alterne as duas ideias.
+- Título não encosta na logo (a logo ocupa x de 815 a 1030).
+- O amarelo é só detalhe; as cores principais vêm da embalagem do produto.
 - Foto real de cão ou gato em destaque, pacote nítido, título com letra grossa + manuscrita, 1 a 4 destaques com ícone, patinhas suaves.
 - Rodapé: WhatsApp (31) 99174-4242, Rua Iara, 371, "Venha conferir!".
 - Variar cena, cor, posição e piada. Não repetir a mesma composição em dias seguidos. Pode ter mais de um produto.
-- Nada de texto por cima do animal ou do pacote, nem imagem borrada.
+- Nada de texto por cima do animal, do rosto de pessoas ou do pacote, nem imagem borrada.
 
 ## Legenda
 - Português, descontraída, 1 a 3 frases, com "Venha conferir" (ou parecido) e emoji de patinhas. **No máximo 5 hashtags.**
 
 ## Cuidados
+- **Nada da marca Magnus** (pedido do dono em 29/12/2026).
 - Só produtos da lista. Sabor, porte e idade precisam bater com o que está escrito na embalagem da imagem.
 - Não citar preço, promoção, desconto, estoque ou entrega. Não prometer cura ou efeito na saúde.
 - Premier Urinário e Supreme Dermato: só apresentar o produto e escrever "consulte o veterinário".
@@ -28,7 +33,6 @@ O tipo segue o ciclo cão, gato, cão, gato, variado (casinha, coleira, mordedor
 - Quatree Carne
 - Quatree Select: gato castrado, RP filhote, RP, RMG
 - Hot Dog: RMG sem corantes, RP. Hot Cat: colorida, sem corantes
-- Magnus: Todo Dia Carne, Chips, Cat Adulto, Cat Castrado, Só Recheados
 - Golden: cães RMG, cães RP, gato
 - Premier: RP, RP Ambientes, Gato Urinário
 - Whiskas gato
